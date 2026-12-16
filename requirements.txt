@@ -1,1 +1,4 @@
-streamlit\npandas\nscikit-learn==1.8.0\njoblib\n
+streamlit
+pandas
+scikit-learn==1.8.0
+joblib
